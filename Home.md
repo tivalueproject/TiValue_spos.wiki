@@ -5,7 +5,7 @@
 * [TV Online Testnet Wallet](https://testwallet.t.top)
 * [TV Online Mainnet Wallet](https://wallet.t.top)
 
-# TiValue (VSYS) Applications
+# TiValue (TV) Applications
 
 ## TV Full Node
 * Source Code: [TV Full Node](https://github.com/tivalueproject/TiValue_spos)
