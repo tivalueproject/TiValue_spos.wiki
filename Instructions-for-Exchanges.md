@@ -128,7 +128,7 @@ vsys {
     # Node name to send during handshake. Comment this string out to set random node name.
     # node-name = "My MAINNET node"
     # String with IP address and port to send as external address during handshake. Could be set automatically if uPnP is enabled.
-    declared-address = "localhost:9921"
+    declared-address = "localhost:9121"
   }
   # Wallet settings
   wallet {
