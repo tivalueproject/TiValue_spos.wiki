@@ -181,7 +181,7 @@ vsys {
 
 * **miner**中的**enable**是控制节点铸币的，主服务器请设为`yes`，备份服务器请保持`no`
 
-* 为确保铸币安全，我们建议**reward-address**配置填为您的冷钱包地址。您可以在这里下载V冷钱包 https://t.top/wallet.html 或者通过这个程序生成您的冷钱包地址 [wallet generator](https://github.com/tivalueproject/TVspos_wallet-generator)
+* 为确保铸币安全，我们建议**reward-address**配置填为您的冷钱包地址。您可以在这里下载冷钱包 https://t.top/wallet.html 或者通过这个程序生成您的冷钱包地址 [wallet generator](https://github.com/tivalueproject/TVspos_wallet-generator)
 
 * 为安全起见，**api-key-hash**这项应该设置成您自己的哈希值。您可以通过这个命令算出您的api密钥的哈希值：
 
