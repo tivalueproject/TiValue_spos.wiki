@@ -207,6 +207,9 @@ Security warning: Every full node provides RESTful API for interaction with chai
 
 You could use the following method to call APIs.
 
+### Use Python SDK
+
+If you use python to do integration, we strongly suggest you use [pvtvspos](https://github.com/tivalueproject/pytvspos) project. The pytvspos specification is [here](https://github.com/tivalueproject/pytvspos/wiki/PYTVSPOS-User-Guide-Specification-%28English%29).
 
 ### Use Swagger
 
