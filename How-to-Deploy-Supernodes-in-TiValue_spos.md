@@ -323,7 +323,18 @@ Select one supernode that MAB is lower than yours. If you contend failed due to 
 # Start Contend Action
 
 When everything is ready (```available``` balance >= 50000 TV Coins, ```effective``` balance >= 1 million TV Coins, and ```mintingAverage``` balance > target supernode's MAB), you can start to contend now.
+### Use Python SDK
 
+If you are familiar with python, we suggest you use [pvtvspos](https://github.com/tivalueproject/pytvspos) to contend. The following is the sample code that contend on testnet:
+
+```python
+import pytvspos as pv
+from pytvspos import Account
+custom_wrapper = pv.create_api_wrapper('http://<node ip>:9122', api_key='')
+ts_chain = pv.Chain(chain_name='testnet', chain_id='T', address_version=29, api_wrapper=custom_wrapper)
+my_node = Account(chain=ts_chain, private_key='<your base58 private key>')
+my_node.contend(<target slot id>)
+```
 ### Use Swagger
 
 You could open ```http://<node ip>:9122``` in browser.
