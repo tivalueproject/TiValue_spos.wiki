@@ -327,6 +327,18 @@ $ curl -X GET 'http://<node ip>:9122/consensus/allSlotsInfo'
 
 当一切准备就绪（可用余额>=50000个TV币，有效余额>=1百万个TV币，您的MAB值>竞选目标节点的MAB值），您就可以开始竞选超级节点了。
 
+### 使用 Python SDK
+
+如果您比较熟悉Python，我们建议您用[pvtvspos](https://github.com/tivalueproject/pytvspos)来进行竞选。以下是在测试网上竞选的代码范例：
+
+```python
+import pytvspos as pv
+from pytvspos import Account
+custom_wrapper = pv.create_api_wrapper('http://<node ip>:9122', api_key='')
+ts_chain = pv.Chain(chain_name='testnet', chain_id='T', address_version=29, api_wrapper=custom_wrapper)
+my_node = Account(chain=ts_chain, private_key='<your base58 private key>')
+my_node.contend(<target slot id>)
+```
 
 ### 使用 Swagger
 
