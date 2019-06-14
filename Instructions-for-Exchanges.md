@@ -487,6 +487,8 @@ Some common id of transaction types:
 
 ### Cold Wallet Payment Signature
 
+To make sure asset is safty, the exchange collects coins from hot wallet and stores these coins in cold wallet. When user widthdraw coins, the exchange transfer out to user from cold wallet. To transfer out the coins from cold wallet, the key point is generating the payment signature. The steps can refer the `send_payment(...)` method of [account.py](https://github.com/tivalueproject/pytvspos/blob/master/account.py) in [pytvspos](https://github.com/tivalueproject/pytvspos).
+
 And you can write your own program to generate payment signature as well. 
 For example, if you want to send a payment which JSON format like this:
 
