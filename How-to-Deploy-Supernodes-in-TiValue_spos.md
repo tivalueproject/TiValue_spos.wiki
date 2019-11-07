@@ -169,7 +169,7 @@ vsys {
 
 	```
 	# For TestNet
-	known-peers = ["114.116.146.7:9123"]
+	known-peers = ["47.75.189.157:9123"]
 	# For MainNet (contact us to get more known peers)
 	known-peers = ["47.245.58.52:9121","47.112.133.6:9121","47.97.253.179:9121","47.75.189.4:9121","59.110.138.177:9121","114.116.152.233:9121","47.74.2.221:9121","47.104.199.127:9121","47.96.157.181:9121"]
 	```
@@ -183,7 +183,7 @@ vsys {
 * For security reason, it is better to set you own **api-key-hash**. You could check the hash by this command
 
 	```
-	curl -X POST -d '<input your api key>' 'http://114.116.146.7:9122/utils/hash/secure'
+	curl -X POST -d '<input your api key>' 'http://47.75.189.157:9122/utils/hash/secure'
 	```
 
 * Finnaly, we save the file, for example name it as "tv-mainnet.conf".
